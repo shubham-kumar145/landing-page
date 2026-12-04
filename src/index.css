@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+/* Brand theme — main color taken from bebsmart.online (#e3304b) */
+@theme {
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  --color-brand: #e3304b;
+  --color-brand-dark: #c21f3a;
+  --color-brand-light: #ff6b81;
+  --color-brand-soft: #fde8ec;
+  --color-ink: #17161c;
+  --color-muted: #5f5d68;
+  --color-line: #ece9ef;
+  --color-cream: #fbf7f8;
+
+  --animate-bob: bob 5s ease-in-out infinite;
+  --animate-bob-slow: bob 6s ease-in-out infinite reverse;
+
+  @keyframes bob {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+  }
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body {
+    @apply bg-white font-sans text-ink antialiased;
+  }
+}
+
+/* Fade-up when a section scrolls into view */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.reveal.show {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .reveal { opacity: 1; transform: none; }
+}
