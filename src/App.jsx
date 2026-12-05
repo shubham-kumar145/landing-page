@@ -1,9 +1,9 @@
 import useReveal from "./hooks/useReveal";
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
-import About from "./components/About";
-import Features from "./components/Features";
+import Discover from "./components/Discover";
 import Audience from "./components/Audience";
+import VendorDashboard from "./components/VendorDashboard";
 import HowItWorks from "./components/HowItWorks";
 import FAQ from "./components/FAQ";
 import CTA from "./components/CTA";
@@ -17,9 +17,9 @@ export default function App() {
       <Navbar />
       <main>
         <Hero />
-        <About />
-        <Features />
+        <Discover />
         <Audience />
+        <VendorDashboard />
         <HowItWorks />
         <FAQ />
         <CTA />

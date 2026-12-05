@@ -2,31 +2,35 @@
 
 /* Brand theme — main color taken from bebsmart.online (#e3304b) */
 @theme {
-  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 
   --color-brand: #e3304b;
   --color-brand-dark: #c21f3a;
-  --color-brand-light: #ff6b81;
-  --color-brand-soft: #fde8ec;
-  --color-ink: #17161c;
-  --color-muted: #5f5d68;
-  --color-line: #ece9ef;
-  --color-cream: #fbf7f8;
+  --color-brand-soft: #fde4e7;
+  --color-ink: #1c1819;
+  --color-muted: #5d5759;
+  --color-line: #ebe4df;
+  --color-cream: #f8f4ef;
+
+  --shadow-card: 0 18px 44px -22px rgba(28, 24, 25, 0.3);
 
   --animate-bob: bob 5s ease-in-out infinite;
   --animate-bob-slow: bob 6s ease-in-out infinite reverse;
 
   @keyframes bob {
     0%, 100% { transform: translateY(0); }
-    50% { transform: translateY(-10px); }
+    50% { transform: translateY(-8px); }
   }
 }
 
 @layer base {
   html { scroll-behavior: smooth; }
   body {
-    @apply bg-white font-sans text-ink antialiased;
+    @apply bg-cream font-sans text-ink antialiased;
   }
+  /* keep anchored sections clear of the sticky header */
+  section[id], div[id] { scroll-margin-top: 80px; }
+  button { cursor: pointer; }
 }
 
 /* Fade-up when a section scrolls into view */
@@ -38,6 +42,12 @@
 .reveal.show {
   opacity: 1;
   transform: none;
+}
+
+/* Giant outlined wordmark in the footer */
+.outline-text {
+  color: transparent;
+  -webkit-text-stroke: 1.5px #b9aea8;
 }
 
 @media (prefers-reduced-motion: reduce) {

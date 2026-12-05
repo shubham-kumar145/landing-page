@@ -1,22 +1,22 @@
 import { LOGIN_URL } from "../constants";
-import { Button, Container } from "./ui";
+import { Button, Container, Icon } from "./ui";
 
 export default function CTA() {
   return (
-    <section className="bg-cream pb-[72px] md:pb-24">
-      <Container>
-        <div className="reveal relative overflow-hidden rounded-[30px] bg-gradient-to-br from-brand to-[#ff5f78] px-6 py-16 text-center text-white sm:px-10">
-          <div className="absolute -right-20 -top-[120px] h-[300px] w-[300px] rounded-full bg-white/10" />
-          <div className="absolute -bottom-[100px] -left-[60px] h-[220px] w-[220px] rounded-full bg-white/10" />
-          <h2 className="relative mb-4 text-[clamp(30px,3.6vw,44px)] font-extrabold leading-tight tracking-tight">
-            Ready to connect and grow?
-          </h2>
-          <p className="relative mx-auto mb-8 max-w-[560px] text-lg opacity-90">
-            Join B-Smart today and see what social shopping feels like.
-          </p>
-          <Button href={LOGIN_URL} variant="white" className="relative">
-            Sign in to B-Smart →
+    <section className="bg-brand py-12 text-white md:py-16">
+      <Container className="reveal flex flex-col items-start justify-between gap-7 md:flex-row md:items-center">
+        <h2 className="text-[clamp(30px,4vw,48px)] font-extrabold leading-[1.08] tracking-[-0.03em]">
+          Good finds start with
+          <br />
+          good connections.
+        </h2>
+        <div className="flex flex-wrap items-center gap-6">
+          <Button href={LOGIN_URL} variant="white" className="!px-9 !py-4">
+            Join B-Smart <Icon name="arrow" className="h-4 w-4" />
           </Button>
+          <a href={LOGIN_URL} className="text-sm font-bold underline underline-offset-4">
+            Start selling
+          </a>
         </div>
       </Container>
     </section>
