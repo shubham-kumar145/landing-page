@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { LOGIN_URL,VENDOR_SIGNUP_URL, MEMBER_POINTS } from "../constants";
+import { LOGIN_URL,VENDOR_SIGNUP_URL, MEMBER_POINTS, BCOIN_POINTS } from "../constants";
 import { Button, Container, Heading, Icon, PostCard } from "./ui";
 
 const loom = [
@@ -68,6 +68,27 @@ export default function Audience() {
                 </li>
               ))}
             </ul>
+
+            <div className="mt-7 rounded-2xl border border-amber-200 bg-gradient-to-br from-amber-50 to-white p-5">
+              <div className="flex items-center gap-3">
+                <span className="grid h-10 w-10 flex-none place-items-center rounded-full bg-gradient-to-br from-amber-300 to-amber-500 text-lg font-extrabold text-ink shadow-[inset_0_-2px_0_rgba(0,0,0,.15)]">
+                  B
+                </span>
+                <p className="font-extrabold leading-tight">
+                  Get rewarded with B-Coins
+                  <small className="block text-xs font-medium text-muted">The more you shop and share, the more you save.</small>
+                </p>
+              </div>
+              <ul className="mt-4 grid gap-2 sm:grid-cols-3">
+                {BCOIN_POINTS.map((b) => (
+                  <li key={b.title} className="rounded-xl bg-white px-3 py-2.5 text-xs leading-snug shadow-sm">
+                    <b className="block text-sm text-[#b7791f]">{b.title}</b>
+                    {b.text}
+                  </li>
+                ))}
+              </ul>
+            </div>
+
             <Button href={LOGIN_URL} className="mt-8">
               Join as a member <Icon name="arrow" className="h-4 w-4" />
             </Button>

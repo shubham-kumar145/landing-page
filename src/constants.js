@@ -36,6 +36,12 @@ export const MEMBER_POINTS = [
   "Buy straight from the feed",
 ];
 
+export const BCOIN_POINTS = [
+  { title: "Earn", text: "on every purchase you make" },
+  { title: "Collect", text: "for posting, reviewing and inviting friends" },
+  { title: "Redeem", text: "for discounts on your next order" },
+];
+
 export const VENDOR_POINTS = [
   "Manage products, posts and your storefront",
   "Chat with customers directly",
