@@ -17,6 +17,13 @@
   --animate-bob: bob 5s ease-in-out infinite;
   --animate-bob-slow: bob 6s ease-in-out infinite reverse;
 
+  --animate-fade: fade 0.45s ease both;
+
+  @keyframes fade {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: none; }
+  }
+
   @keyframes bob {
     0%, 100% { transform: translateY(0); }
     50% { transform: translateY(-8px); }
