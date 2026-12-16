@@ -2,14 +2,87 @@ export const LOGIN_URL = "https://bebsmart.online/login";
 export const VENDOR_SIGNUP_URL = "https://bebsmart.online/vendor-signup";
 
 export const NAV_LINKS = [
-  { label: "Discover", href: "#discover" },
+  { label: "Features", href: "#features" },
+  { label: "Marketplace", href: "#marketplace" },
   { label: "For members", href: "#members" },
   { label: "For vendors", href: "#vendors" },
   { label: "How it works", href: "#how" },
   { label: "FAQ", href: "#faq" },
 ];
 
-export const MARQUEE = ["Post", "Connect", "Discover", "Shop", "Repeat"];
+export const MARKET_URL = "https://bebsmart.online/market";
+
+export const MARQUEE = ["Moments", "bSparks", "Spotlights", "Campaigns", "Marketplace", "Messages", "B-Coins"];
+
+// What is inside the platform. Images come from bebsmart.online.
+export const FEATURES = [
+  {
+    id: "moments",
+    label: "Moments",
+    title: "Share the moments that make you, you",
+    text: "Post photos and videos, build a following and keep up with the people, creators and shops you care about.",
+    points: ["Photo and video posts", "Pin your best posts to your profile", "All, Following and Buzz feeds"],
+    alt: "Three friends in sunglasses on photo post cards",
+    bg: "linear-gradient(120deg,#e3304b,#f9731f)",
+  },
+  {
+    id: "bsparks",
+    label: "bSparks",
+    title: "Short videos you can't stop watching",
+    text: "bSparks are quick, engaging reels. Watch, like, comment and follow, and earn B-Coins for eligible videos you finish.",
+    points: ["Swipe through full-screen reels", "Earn B-Coins as you watch", "See views and retention on your own"],
+    alt: "Creators on short video cards with likes",
+    bg: "linear-gradient(120deg,#4c1d95,#c0267e)",
+  },
+  {
+    id: "marketplace",
+    label: "Marketplace",
+    title: "Shop without leaving the feed",
+    text: "Browse products and book services from independent vendors, then check out with B-Coins, secure online payment or both.",
+    points: ["Products and bookable services", "Nine categories to explore", "Order updates by email or WhatsApp"],
+    alt: "Handbag, heels and perfume on product cards",
+    bg: "linear-gradient(120deg,#5b2c14,#b9772f)",
+  },
+  {
+    id: "spotlights",
+    label: "Spotlights",
+    title: "Offers picked for you",
+    text: "Spotlights bring you ads and offers from vendors, while Campaigns show products right inside promoted reels.",
+    points: ["Vendor offers curated for you", "Tap a product inside a reel", "See prices and discounts at a glance"],
+    alt: "Creators on highlighted offer cards",
+    bg: "linear-gradient(120deg,#9d0f4f,#f0407f)",
+  },
+  {
+    id: "chat",
+    label: "Messages",
+    title: "Talk to friends and shops in one place",
+    text: "Message buyers, sellers and followers directly. Ask about a product before you buy, or just catch up.",
+    points: ["Chat directly with vendors", "Stay in touch with people you follow", "No switching to another app"],
+    alt: "Three chat screens showing private, group and media messages",
+    bg: "linear-gradient(120deg,#1e1b5e,#6d4be0)",
+  },
+  {
+    id: "rewards",
+    label: "B-Coins",
+    title: "Get rewarded for being here",
+    text: "Collect B-Coins by watching eligible videos and joining campaigns. Use them at checkout or swap them for gift cards.",
+    points: ["Coins land in your wallet", "Pay part of an order with coins", "Redeem for gift cards"],
+    alt: "Gift box, gold coins and a happy member on reward cards",
+    bg: "linear-gradient(120deg,#2a0a4a,#7a2bbf)",
+  },
+];
+
+export const CATEGORIES = [
+  { label: "Tech", image: "tech" },
+  { label: "Beauty", image: "beauty" },
+  { label: "Home Services", image: "home-services" },
+  { label: "Education", image: "education" },
+  { label: "Home Essentials", image: "home-essentials" },
+  { label: "Photography", image: "photography" },
+  { label: "Health & Wellness", image: "health" },
+  { label: "Business Consulting", image: "consulting" },
+  { label: "Delivery", image: "delivery" },
+];
 
 export const DISCOVER_TABS = [
   {
@@ -37,15 +110,16 @@ export const MEMBER_POINTS = [
 ];
 
 export const BCOIN_POINTS = [
-  { title: "Earn", text: "on every purchase you make" },
-  { title: "Collect", text: "for posting, reviewing and inviting friends" },
-  { title: "Redeem", text: "for discounts on your next order" },
+  { title: "Earn", text: "by watching eligible bSparks and videos" },
+  { title: "Collect", text: "more from campaigns, challenges and events" },
+  { title: "Redeem", text: "at checkout or for gift cards" },
 ];
 
 export const VENDOR_POINTS = [
-  "Manage products, posts and your storefront",
+  "List products with variants in your own storefront",
+  "Run Spotlights and Campaigns to reach more customers",
+  "Track performance with reports and analytics",
   "Chat with customers directly",
-  "Create and publish new products with ease",
 ];
 
 export const STEPS = [
@@ -60,5 +134,6 @@ export const FAQS = [
   { q: "Who can use B-Smart?", a: "Anyone. Join as a member to connect and shop, or as a vendor to sell your products and grow your business." },
   { q: "How do I start selling on B-Smart?", a: "Sign in, set up your vendor shop and add your products. Then share posts about them to reach new buyers." },
   { q: "Can I chat with vendors before buying?", a: "Yes. Send the vendor a direct message to ask about size, colour, stock or anything else." },
+  { q: "What are B-Coins and how do I earn them?", a: "B-Coins are the reward coins in your B-Smart wallet. You earn them by watching eligible videos, joining campaigns or events, and through special promotions. Use them towards marketplace orders or redeem them for gift cards. Some bonus coins may have an expiry date." },
   { q: "Is it free to join?", a: "Yes, it's free to join B-Smart." },
 ];

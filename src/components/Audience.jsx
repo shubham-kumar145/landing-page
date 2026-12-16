@@ -76,7 +76,7 @@ export default function Audience() {
                 </span>
                 <p className="font-extrabold leading-tight">
                   Get rewarded with B-Coins
-                  <small className="block text-xs font-medium text-muted">The more you shop and share, the more you save.</small>
+                  <small className="block text-xs font-medium text-muted">Watch, take part and turn your time into savings.</small>
                 </p>
               </div>
               <ul className="mt-4 grid gap-2 sm:grid-cols-3">

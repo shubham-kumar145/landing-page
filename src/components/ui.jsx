@@ -1,4 +1,5 @@
 // Small shared pieces used across sections.
+import { LOGO_PIECES } from "../logo";
 
 export function Logo({ light = false }) {
   return (
@@ -9,10 +10,14 @@ export function Logo({ light = false }) {
   );
 }
 
-export function LogoMark({ className = "h-8 w-8 text-base" }) {
+export function LogoMark({ className = "h-8 w-8" }) {
   return (
-    <span className={`grid flex-none place-items-center rounded-[28%] bg-brand font-extrabold text-white ${className}`}>
-      B
+    <span className={`flex-none rounded-[28%] bg-[linear-gradient(135deg,#ff383e,#f20a38_35%,#d0002b_65%,#a8001e)] ${className}`}>
+      <svg aria-hidden="true" viewBox="200 226 850 850" fill="#fff" className="block h-full w-full">
+        {LOGO_PIECES.map(({ d }) => (
+          <path key={d} d={d} />
+        ))}
+      </svg>
     </span>
   );
 }

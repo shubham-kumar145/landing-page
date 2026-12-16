@@ -5,7 +5,8 @@ const columns = [
   {
     title: "Platform",
     links: [
-      { label: "Discover", href: "#discover" },
+      { label: "Features", href: "#features" },
+      { label: "Marketplace", href: "#marketplace" },
       { label: "For members", href: "#members" },
       { label: "For vendors", href: "#vendors" },
     ],

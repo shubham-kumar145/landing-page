@@ -29,7 +29,7 @@ function Dashboard() {
 
       <div className="rounded-2xl border-[6px] border-[#4a4446] bg-white">
         <div className="flex items-center gap-2 border-b border-line px-4 py-3 text-sm font-extrabold">
-          <LogoMark className="h-5 w-5 text-[10px]" /> B-Smart
+          <LogoMark className="h-5 w-5" /> B-Smart
           <Icon name="bell" className="ml-auto h-4 w-4" />
           <Avatar n={4} className="h-7 w-7" />
         </div>

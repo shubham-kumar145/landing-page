@@ -1,6 +1,8 @@
 import useReveal from "./hooks/useReveal";
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
+import Features from "./components/Features";
+import Marketplace from "./components/Marketplace";
 import Discover from "./components/Discover";
 import Audience from "./components/Audience";
 import VendorDashboard from "./components/VendorDashboard";
@@ -17,7 +19,9 @@ export default function App() {
       <Navbar />
       <main>
         <Hero />
+        <Features />
         <Discover />
+        <Marketplace />
         <Audience />
         <VendorDashboard />
         <HowItWorks />

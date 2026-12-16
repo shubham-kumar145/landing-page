@@ -3,7 +3,7 @@ import { Avatar, Button, Container, Icon, PostCard, Sparks } from "./ui";
 
 function Collage() {
   return (
-    <div className="reveal grid items-center gap-4 sm:grid-cols-[1.25fr_1fr]">
+    <div className="reveal relative grid items-center gap-4 rounded-[36px] bg-[linear-gradient(135deg,#ff383e,#f20a38_35%,#d0002b_65%,#a8001e)] p-4 sm:grid-cols-[1.25fr_1fr] sm:p-7">
       <PostCard
         avatar={1}
         name="ananyaa.verma"
@@ -73,21 +73,27 @@ export default function Hero() {
                 <Avatar key={n} n={n} className="h-12 w-12 border-2 border-cream" />
               ))}
             </div>
+            <p className="mt-3 text-sm text-muted">Free to join, as a member or a vendor.</p>
           </div>
 
           <Collage />
         </Container>
       </section>
 
-      <div className="bg-brand-soft py-4">
-        <Container className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-sm font-semibold uppercase tracking-[0.2em] md:justify-between">
-          {MARQUEE.map((word, i) => (
-            <span key={word} className="contents">
-              {i > 0 && <span aria-hidden="true" className="text-brand">•</span>}
-              <span>{word}</span>
-            </span>
+      {/* Moving strip; the second copy makes the loop seamless */}
+      <div className="overflow-hidden bg-brand-soft py-4">
+        <div className="flex w-max animate-marquee">
+          {[0, 1].map((copy) => (
+            <ul key={copy} aria-hidden={copy === 1} className="flex min-w-[100vw] flex-none justify-around text-base font-bold">
+              {MARQUEE.map((word) => (
+                <li key={word} className="flex items-center whitespace-nowrap">
+                  <span className="px-7">{word}</span>
+                  <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-brand" />
+                </li>
+              ))}
+            </ul>
           ))}
-        </Container>
+        </div>
       </div>
     </>
   );
