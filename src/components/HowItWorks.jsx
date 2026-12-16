@@ -7,7 +7,7 @@ function ProfilePreview() {
   return (
     <div className="grid w-full justify-items-center gap-2.5">
       <p className="flex items-center gap-1.5 justify-self-start text-xs font-extrabold">
-        <LogoMark className="h-5 w-5 text-[10px]" /> B-Smart
+        <LogoMark className="h-5 w-5" /> B-Smart
       </p>
       <img src="/img/profile.jpg" alt="" className="h-16 w-16 rounded-full object-cover" />
       <p className="text-sm font-bold">Create your profile</p>

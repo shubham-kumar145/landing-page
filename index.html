@@ -10,6 +10,16 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <!-- Loading screen: only the first time this browser opens the site -->
+    <style>html.loading { background: #d0002b; } html.loading #root { visibility: hidden; } html.loading:has(.loader) #root { visibility: visible; }</style>
+    <script>
+      try {
+        if (!localStorage.getItem("bsmart-intro-seen")) {
+          localStorage.setItem("bsmart-intro-seen", "1");
+          document.documentElement.classList.add("loading");
+        }
+      } catch (e) { /* storage blocked: skip the loading screen */ }
+    </script>
   </head>
   <body>
     <div id="root"></div>
