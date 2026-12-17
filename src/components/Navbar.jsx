@@ -6,7 +6,7 @@ export default function Navbar() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-line bg-cream/90 backdrop-blur-md">
+    <header className="site-header sticky top-0 z-50 border-b border-line bg-cream/90 backdrop-blur-md">
       <Container className="flex h-[70px] items-center justify-between gap-3">
         <Logo />
 
@@ -41,7 +41,7 @@ export default function Navbar() {
 
       {/* Mobile menu */}
       {open && (
-        <nav className="flex flex-col border-t border-line bg-cream lg:hidden">
+        <nav className="flex flex-col border-t border-line bg-cream text-ink lg:hidden">
           {[...NAV_LINKS, { label: "Log in", href: LOGIN_URL }].map((l) => (
             <a
               key={l.label}

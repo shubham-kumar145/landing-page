@@ -1,6 +1,8 @@
 import { LOGIN_URL } from "../constants";
 import { Container, Logo } from "./ui";
 
+const SITE = "https://bebsmart.online";
+
 const columns = [
   {
     title: "Platform",
@@ -16,7 +18,18 @@ const columns = [
     links: [
       { label: "How it works", href: "#how" },
       { label: "FAQ", href: "#faq" },
+      { label: "Contact", href: `${SITE}/contact` },
       { label: "Log in", href: LOGIN_URL },
+    ],
+  },
+  {
+    title: "Company",
+    links: [
+      { label: "About", href: `${SITE}/about` },
+      { label: "Blog", href: `${SITE}/blog` },
+      { label: "Terms", href: `${SITE}/legal/terms` },
+      { label: "Privacy", href: `${SITE}/legal/privacy` },
+      { label: "Refund policy", href: `${SITE}/legal/refund` },
     ],
   },
 ];
@@ -25,8 +38,8 @@ export default function Footer() {
   return (
     <footer className="pt-12 text-sm">
       <Container>
-        <div className="grid gap-10 sm:grid-cols-[1.6fr_1fr_1fr]">
-          <div>
+        <div className="grid gap-10 grid-cols-2 sm:grid-cols-[1.6fr_1fr_1fr_1fr]">
+          <div className="col-span-2 sm:col-span-1">
             <Logo />
             <p className="mt-4 max-w-[340px] leading-relaxed text-muted">
               A social commerce platform that brings people, products and shops together. Connect, discover, chat and shop,

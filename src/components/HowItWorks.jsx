@@ -9,7 +9,7 @@ function ProfilePreview() {
       <p className="flex items-center gap-1.5 justify-self-start text-xs font-extrabold">
         <LogoMark className="h-5 w-5" /> B-Smart
       </p>
-      <img src="/img/profile.jpg" alt="" className="h-16 w-16 rounded-full object-cover" />
+      <img src="/img/people/avatar-9.webp" alt="" className="h-16 w-16 rounded-full object-cover" />
       <p className="text-sm font-bold">Create your profile</p>
       <p className="w-full rounded-md border border-line px-3 py-2 text-xs">Aditi Sharma</p>
       <p className="flex w-full items-center justify-between rounded-md border border-line px-3 py-2 text-xs">
@@ -24,14 +24,14 @@ function ExplorePreview() {
   return (
     <div className="w-full">
       <div className="flex items-center gap-3">
-        <Avatar n={3} className="h-12 w-12" />
+        <Avatar n={7} className="h-12 w-12" />
         <p className="text-sm font-bold leading-tight">
           rhea.kapoor
           <small className="block text-[11px] font-medium text-muted">Fashion · Travel · Finds</small>
         </p>
       </div>
       <p className={`ml-auto mt-3 w-fit ${redButton}`}>Follow</p>
-      <img src="/img/explore.jpg" alt="" className="mt-4 h-36 w-full rounded-lg object-cover" />
+      <img src="/img/cut/plane.webp" alt="" className="mt-4 h-36 w-full rounded-lg object-cover" />
     </div>
   );
 }
@@ -48,7 +48,7 @@ function ShopPreview() {
       </div>
       <p className="text-xs font-semibold">Street Runner Sneakers</p>
       <div className="mt-1 flex items-center justify-between">
-        <p className="text-sm font-extrabold">INR 2499</p>
+        <p className="text-sm font-extrabold">₹2,499</p>
         <p className={redButton}>Add to bag</p>
       </div>
     </div>

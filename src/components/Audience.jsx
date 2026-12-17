@@ -3,9 +3,9 @@ import { LOGIN_URL,VENDOR_SIGNUP_URL, MEMBER_POINTS, BCOIN_POINTS } from "../con
 import { Button, Container, Heading, Icon, PostCard } from "./ui";
 
 const loom = [
-  { src: "/img/loom-saree.jpg", alt: "Maroon printed saree" },
-  { src: "/img/loom-tote.jpg", alt: "Printed tote bag" },
-  { src: "/img/loom-fabric.jpg", alt: "Folded pink fabric" },
+  { src: "/img/cut/handbag.webp", alt: "Brown leather handbag" },
+  { src: "/img/cut/rail.webp", alt: "Clothes on a rail" },
+  { src: "/img/cut/heels.webp", alt: "Beige high heels" },
 ];
 
 function Switcher() {
@@ -40,8 +40,8 @@ export default function Audience() {
         <div id="members" className="reveal mt-10 grid items-center gap-8 lg:grid-cols-[1.35fr_1fr]">
           <div className="relative overflow-hidden rounded-3xl bg-[#e3d6c8] sm:min-h-[460px]">
             <img
-              src="/img/member.jpg"
-              alt="Smiling woman in front of pink flowers"
+              src="/img/people/member.webp"
+              alt="Smiling woman in front of green leaves"
               className="aspect-square w-full object-cover sm:absolute sm:inset-y-0 sm:left-0 sm:aspect-auto sm:h-full sm:w-[72%] sm:[mask-image:linear-gradient(to_right,black_82%,transparent)]"
             />
             <PostCard
@@ -51,7 +51,7 @@ export default function Audience() {
               imageAlt="Woven tote bag with leather straps"
               imageClass="aspect-[4/3]"
               caption="My new everyday bag 💛 So roomy and classy!"
-              product={{ image: "/img/tote.jpg", name: "Woven Tote Bag", price: "INR 2499" }}
+              product={{ image: "/img/tote.jpg", name: "Woven Tote Bag", price: "₹2,499" }}
               className="relative m-4 sm:ml-auto sm:w-[240px]"
             />
           </div>
@@ -131,9 +131,9 @@ export default function Audience() {
           </div>
 
           <img
-            src="/img/vendor.jpg"
-            alt="Shop owner working on a laptop in a clothing store"
-            className="h-64 w-full object-cover object-right md:col-span-2 lg:col-span-1 lg:h-full"
+            src="/img/people/vendor.webp"
+            alt="Smiling shop owner beside a clothing rail"
+            className="h-64 w-full object-cover object-center md:col-span-2 lg:col-span-1 lg:h-full"
           />
         </div>
       </Container>
