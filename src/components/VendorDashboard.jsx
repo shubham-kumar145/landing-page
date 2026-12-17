@@ -11,15 +11,15 @@ const menu = [
 ];
 
 const products = [
-  { image: "/img/shop-saree.jpg", name: "Block Print Saree", price: "INR 3499" },
-  { image: "/img/shop-tote.jpg", name: "Handwoven Tote", price: "INR 1799" },
-  { image: "/img/shop-shoes.jpg", name: "Everyday Sneakers", price: "INR 2499" },
+  { image: "/img/cut/handbag.webp", name: "Leather Handbag", price: "₹2,699" },
+  { image: "/img/cut/heels.webp", name: "High Heels", price: "₹1,799" },
+  { image: "/img/cut/perfume.webp", name: "Eau de Parfum", price: "₹1,299" },
 ];
 
 const messages = [
-  { avatar: 3, name: "ananyaa.verma", text: "Is this in stock?", time: "Now" },
+  { avatar: 6, name: "ananyaa.verma", text: "Is this in stock?", time: "Now" },
   { avatar: 2, name: "rishi.patra", text: "Do you have this in blue?", time: "10m" },
-  { avatar: 4, name: "kavya.dosh", text: "Thanks! Placing my order.", time: "1h" },
+  { avatar: 1, name: "kavya.dosh", text: "Thanks! Placing my order.", time: "1h" },
 ];
 
 function Dashboard() {
@@ -31,7 +31,7 @@ function Dashboard() {
         <div className="flex items-center gap-2 border-b border-line px-4 py-3 text-sm font-extrabold">
           <LogoMark className="h-5 w-5" /> B-Smart
           <Icon name="bell" className="ml-auto h-4 w-4" />
-          <Avatar n={4} className="h-7 w-7" />
+          <Avatar n={8} className="h-7 w-7" />
         </div>
 
         <div className="grid sm:grid-cols-[130px_1fr]">

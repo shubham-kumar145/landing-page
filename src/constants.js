@@ -12,7 +12,6 @@ export const NAV_LINKS = [
 
 export const MARKET_URL = "https://bebsmart.online/market";
 
-export const MARQUEE = ["Moments", "bSparks", "Spotlights", "Campaigns", "Marketplace", "Messages", "B-Coins"];
 
 // What is inside the platform. Images come from bebsmart.online.
 export const FEATURES = [
@@ -22,7 +21,7 @@ export const FEATURES = [
     title: "Share the moments that make you, you",
     text: "Post photos and videos, build a following and keep up with the people, creators and shops you care about.",
     points: ["Photo and video posts", "Pin your best posts to your profile", "All, Following and Buzz feeds"],
-    alt: "Three friends in sunglasses on photo post cards",
+    alt: "Photo posts getting likes, a comment and a new follower",
     bg: "linear-gradient(120deg,#e3304b,#f9731f)",
   },
   {
@@ -31,7 +30,7 @@ export const FEATURES = [
     title: "Short videos you can't stop watching",
     text: "bSparks are quick, engaging reels. Watch, like, comment and follow, and earn B-Coins for eligible videos you finish.",
     points: ["Swipe through full-screen reels", "Earn B-Coins as you watch", "See views and retention on your own"],
-    alt: "Creators on short video cards with likes",
+    alt: "Short videos playing one after another, earning B-Coins",
     bg: "linear-gradient(120deg,#4c1d95,#c0267e)",
   },
   {
@@ -40,7 +39,7 @@ export const FEATURES = [
     title: "Shop without leaving the feed",
     text: "Browse products and book services from independent vendors, then check out with B-Coins, secure online payment or both.",
     points: ["Products and bookable services", "Nine categories to explore", "Order updates by email or WhatsApp"],
-    alt: "Handbag, heels and perfume on product cards",
+    alt: "A product being tapped and dropped into the shopping bag",
     bg: "linear-gradient(120deg,#5b2c14,#b9772f)",
   },
   {
@@ -49,7 +48,7 @@ export const FEATURES = [
     title: "Offers picked for you",
     text: "Spotlights bring you ads and offers from vendors, while Campaigns show products right inside promoted reels.",
     points: ["Vendor offers curated for you", "Tap a product inside a reel", "See prices and discounts at a glance"],
-    alt: "Creators on highlighted offer cards",
+    alt: "Offers turning on a stage under spotlights",
     bg: "linear-gradient(120deg,#9d0f4f,#f0407f)",
   },
   {
@@ -58,7 +57,7 @@ export const FEATURES = [
     title: "Talk to friends and shops in one place",
     text: "Message buyers, sellers and followers directly. Ask about a product before you buy, or just catch up.",
     points: ["Chat directly with vendors", "Stay in touch with people you follow", "No switching to another app"],
-    alt: "Three chat screens showing private, group and media messages",
+    alt: "A chat with a shop, from first question to placed order",
     bg: "linear-gradient(120deg,#1e1b5e,#6d4be0)",
   },
   {
@@ -67,7 +66,7 @@ export const FEATURES = [
     title: "Get rewarded for being here",
     text: "Collect B-Coins by watching eligible videos and joining campaigns. Use them at checkout or swap them for gift cards.",
     points: ["Coins land in your wallet", "Pay part of an order with coins", "Redeem for gift cards"],
-    alt: "Gift box, gold coins and a happy member on reward cards",
+    alt: "A spinning gold coin, a gift box and an order paid partly with B-Coins",
     bg: "linear-gradient(120deg,#2a0a4a,#7a2bbf)",
   },
 ];
@@ -133,6 +132,8 @@ export const FAQS = [
   { q: "How is it different from a regular online store?", a: "Shopping happens inside a social feed. You find products through posts from people and shops you follow, and you can talk to the vendor before you buy." },
   { q: "Who can use B-Smart?", a: "Anyone. Join as a member to connect and shop, or as a vendor to sell your products and grow your business." },
   { q: "How do I start selling on B-Smart?", a: "Sign in, set up your vendor shop and add your products. Then share posts about them to reach new buyers." },
+  { q: "Do I need a separate account to sell?", a: "No. Switch your account to vendor in Settings and keep posting and following as before. It is one account, not a separate app." },
+  { q: "Can I cancel an order?", a: "Yes, until the seller marks it as shipped. B-Coins go back to your wallet right away. Money paid through Razorpay usually takes 5 to 7 business days, depending on your bank." },
   { q: "Can I chat with vendors before buying?", a: "Yes. Send the vendor a direct message to ask about size, colour, stock or anything else." },
   { q: "What are B-Coins and how do I earn them?", a: "B-Coins are the reward coins in your B-Smart wallet. You earn them by watching eligible videos, joining campaigns or events, and through special promotions. Use them towards marketplace orders or redeem them for gift cards. Some bonus coins may have an expiry date." },
   { q: "Is it free to join?", a: "Yes, it's free to join B-Smart." },

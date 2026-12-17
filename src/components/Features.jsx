@@ -1,21 +1,40 @@
 import { useEffect, useRef, useState } from "react";
 import { FEATURES, LOGIN_URL } from "../constants";
+import useScroll, { isCalm } from "../hooks/useScroll";
+import { SCENES } from "./FeatureScenes";
 import { Button, Container, Heading, Icon } from "./ui";
 
-const SLIDE_TIME = 5500;
+const STEP = 55; // scroll distance per feature, in vh
+const NAV = 70;
 
 export default function Features() {
-  const [active, setActive] = useState(0);
-  const [auto, setAuto] = useState(() => !matchMedia("(prefers-reduced-motion: reduce)").matches);
-  const [hover, setHover] = useState(false);
+  const [{ active, before }, setShown] = useState({ active: 0, before: -1 });
+  const [pinned, setPinned] = useState(false);
+  const track = useRef(null);
+  const box = useRef(null);
   const tabs = useRef(null);
 
-  // Moves to the next feature by itself until the visitor picks one
+  const show = (i) => setShown((s) => (s.active === i ? s : { active: i, before: s.active }));
+
+  // Only stays in place while scrolling when everything fits on the screen
   useEffect(() => {
-    if (!auto || hover) return;
-    const timer = setTimeout(() => setActive((active + 1) % FEATURES.length), SLIDE_TIME);
-    return () => clearTimeout(timer);
-  }, [active, auto, hover]);
+    const check = () => setPinned(!isCalm() && box.current.offsetHeight + NAV + 16 <= innerHeight);
+    const watcher = new ResizeObserver(check);
+    watcher.observe(box.current);
+    addEventListener("resize", check);
+    return () => {
+      watcher.disconnect();
+      removeEventListener("resize", check);
+    };
+  }, []);
+
+  useScroll(
+    track,
+    (p) => {
+      if (pinned) show(Math.min(FEATURES.length - 1, Math.floor(p * FEATURES.length)));
+    },
+    { pinned: true }
+  );
 
   // Keeps the active tab in view on phones, without scrolling the page
   useEffect(() => {
@@ -25,12 +44,13 @@ export default function Features() {
   }, [active]);
 
   const pick = (i) => {
-    setAuto(false);
-    setActive(i);
+    if (!pinned) return show(i);
+    const { top, height } = track.current.getBoundingClientRect();
+    scrollTo({ top: scrollY + top + ((i + 0.5) / FEATURES.length) * (height - innerHeight), behavior: "smooth" });
   };
 
   return (
-    <section id="features" className="pt-16 md:pt-24">
+    <section id="features" className="pt-20 md:pt-32">
       <Container>
         <div className="reveal flex flex-wrap items-end justify-between gap-5">
           <Heading>
@@ -42,64 +62,65 @@ export default function Features() {
             Your feed, short videos, shopping, chat and rewards, all in one place. Here's what you'll find inside.
           </p>
         </div>
-
-        <div onMouseEnter={() => setHover(true)} onMouseLeave={() => setHover(false)} className="reveal">
-          <div ref={tabs} className="relative mt-8 flex gap-2 overflow-x-auto pb-1 [scrollbar-width:none]">
-            {FEATURES.map((f, i) => (
-              <button
-                key={f.id}
-                onClick={() => pick(i)}
-                aria-pressed={active === i}
-                className={`min-h-11 flex-none whitespace-nowrap rounded-lg px-5 text-sm font-bold transition-colors ${
-                  active === i ? "bg-ink text-white" : "border border-[#d8cfc9] bg-white hover:text-brand"
-                }`}
-              >
-                {f.label}
-              </button>
-            ))}
-          </div>
-
-          {/* All panels share one grid cell, so the height never jumps */}
-          <div className="mt-4 grid overflow-hidden rounded-3xl text-white">
-            {FEATURES.map((f, i) => {
-              const on = active === i;
-              return (
-                <article
-                  key={f.id}
-                  inert={!on}
-                  style={{ background: f.bg }}
-                  className={`col-start-1 row-start-1 grid content-center items-center gap-8 p-6 transition-opacity duration-700 sm:p-10 lg:grid-cols-[1fr_1.35fr] lg:p-14 ${
-                    on ? "z-10 opacity-100" : "opacity-0"
-                  }`}
-                >
-                  <img
-                    src={`/img/platform/${f.id}.webp`}
-                    alt={f.alt}
-                    className={`mx-auto w-full max-w-[640px] transition-transform duration-1000 ease-out lg:order-2 ${
-                      on ? "translate-y-0 scale-100" : "translate-y-8 scale-90"
-                    }`}
-                  />
-                  <div>
-                    <h3 className="text-[clamp(28px,3.4vw,42px)] font-extrabold leading-[1.08] tracking-tight">{f.title}</h3>
-                    <p className="mt-4 max-w-[440px] leading-relaxed text-white/90">{f.text}</p>
-                    <ul className="mt-5 grid gap-2.5 text-sm font-semibold">
-                      {f.points.map((p) => (
-                        <li key={p} className="flex items-start gap-2.5">
-                          <Icon name="check" className="h-5 w-5" />
-                          {p}
-                        </li>
-                      ))}
-                    </ul>
-                    <Button href={LOGIN_URL} variant="white" className="mt-7">
-                      Try {f.label} <Icon name="arrow" className="h-4 w-4" />
-                    </Button>
-                  </div>
-                </article>
-              );
-            })}
-          </div>
-        </div>
       </Container>
+
+      <div ref={track} style={pinned ? { height: `${100 + STEP * FEATURES.length}vh` } : undefined}>
+        <div className={pinned ? "sticky top-0 flex h-screen items-center" : "pt-8"} style={pinned ? { paddingTop: NAV } : undefined}>
+          <Container>
+            <div ref={box}>
+              <div ref={tabs} className="relative flex gap-2 overflow-x-auto pb-1 [scrollbar-width:none]">
+                {FEATURES.map((f, i) => (
+                  <button
+                    key={f.id}
+                    onClick={() => pick(i)}
+                    aria-pressed={active === i}
+                    className={`min-h-11 flex-none whitespace-nowrap rounded-lg px-5 text-sm font-bold transition-colors ${
+                      active === i ? "bg-ink text-white" : "border border-[#d8cfc9] bg-white hover:text-brand"
+                    }`}
+                  >
+                    {f.label}
+                  </button>
+                ))}
+              </div>
+
+              {/* All panels share one grid cell, so the height never jumps */}
+              <div className="mt-4 grid overflow-hidden rounded-3xl text-white">
+                {FEATURES.map((f, i) => {
+                  const Scene = SCENES[f.id];
+                  return (
+                  <article
+                    key={f.id}
+                    inert={active !== i}
+                    data-state={active === i ? "on" : before === i ? "under" : "off"}
+                    style={{ background: f.bg }}
+                    className="feature col-start-1 row-start-1 grid content-center items-center gap-5 p-5 sm:p-10 lg:h-[calc(100svh-210px)] lg:max-h-[760px] lg:min-h-[480px] lg:grid-cols-[1fr_1.4fr] lg:gap-10 lg:p-12"
+                  >
+                    <div role="img" aria-label={f.alt} className="scene feature-art lg:order-2">
+                      <Scene />
+                    </div>
+                    <div className="feature-copy">
+                      <h3 className="text-[clamp(26px,3.8vw,60px)] font-extrabold leading-[1.02] tracking-tight">{f.title}</h3>
+                      <p className="mt-3 max-w-[440px] text-[15px] leading-relaxed text-white/90 lg:mt-5 lg:text-lg">{f.text}</p>
+                      <ul className="mt-4 grid gap-2 text-sm lg:mt-6 lg:gap-3 lg:text-base font-semibold">
+                        {f.points.map((p) => (
+                          <li key={p} className="flex items-start gap-2.5">
+                            <Icon name="check" className="h-5 w-5" />
+                            {p}
+                          </li>
+                        ))}
+                      </ul>
+                      <Button href={LOGIN_URL} variant="white" className="mt-5 w-fit lg:mt-8">
+                        Try {f.label} <Icon name="arrow" className="h-4 w-4" />
+                      </Button>
+                    </div>
+                  </article>
+                  );
+                })}
+              </div>
+            </div>
+          </Container>
+        </div>
+      </div>
     </section>
   );
 }

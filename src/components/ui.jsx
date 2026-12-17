@@ -40,7 +40,7 @@ export function Button({ href, variant = "primary", className = "", children }) 
 }
 
 export function Container({ className = "", children }) {
-  return <div className={`mx-auto w-[min(1160px,92%)] ${className}`}>{children}</div>;
+  return <div className={`mx-auto w-[min(1280px,92%)] ${className}`}>{children}</div>;
 }
 
 export function Heading({ className = "", children }) {
@@ -109,7 +109,7 @@ export function Icon({ name, className = "h-5 w-5", filled = false }) {
 }
 
 export function Avatar({ n, className = "h-8 w-8" }) {
-  return <img src={`/img/avatar-${n}.jpg`} alt="" className={`flex-none rounded-full object-cover ${className}`} />;
+  return <img src={`/img/people/avatar-${n}.webp`} alt="" className={`flex-none rounded-full object-cover ${className}`} />;
 }
 
 // A social post with a shoppable product row

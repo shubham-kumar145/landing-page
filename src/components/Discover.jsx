@@ -53,11 +53,11 @@ function FeedScreen() {
 }
 
 const profilePosts = [
-  { src: "/img/hero-post.jpg", alt: "Cream jacket outfit" },
-  { src: "/img/explore.jpg", alt: "Street style with sunglasses" },
+  { src: "/img/cut/rail.webp", alt: "Clothes on a rail" },
+  { src: "/img/cut/plane.webp", alt: "Sunset from a plane window" },
   { src: "/img/tote.jpg", alt: "Woven tote bag" },
-  { src: "/img/jacket.jpg", alt: "Cream utility jacket" },
-  { src: "/img/loom-saree.jpg", alt: "Maroon printed saree" },
+  { src: "/img/cut/beauty-flatlay.webp", alt: "Beauty products" },
+  { src: "/img/cut/handbag.webp", alt: "Brown leather handbag" },
   { src: "/img/sneakers.jpg", alt: "Red and white sneakers" },
 ];
 
@@ -66,7 +66,7 @@ function ProfileScreen() {
   return (
     <div className="pt-4">
       <div className="flex items-center gap-4">
-        <img src="/img/profile.jpg" alt="" className="h-16 w-16 flex-none rounded-full object-cover ring-2 ring-brand ring-offset-2" />
+        <img src="/img/people/avatar-6.webp" alt="" className="h-16 w-16 flex-none rounded-full object-cover ring-2 ring-brand ring-offset-2" />
         <div className="grid flex-1 grid-cols-3 text-center text-[11px] text-muted">
           <p><b className="block text-sm text-ink">128</b>Posts</p>
           <p><b className="block text-sm text-ink">12.4k</b>Followers</p>
@@ -107,7 +107,7 @@ function ChatScreen() {
         <img src="/img/sneakers.jpg" alt="" className="h-11 w-11 rounded-lg object-cover" />
         <div className="text-xs leading-tight">
           <p className="font-semibold">Street Runner Sneakers</p>
-          <p className="mt-1 font-extrabold">INR 2499</p>
+          <p className="mt-1 font-extrabold">₹2,499</p>
         </div>
       </div>
       <div className="mt-3 grid gap-2 text-[12px]">
@@ -132,7 +132,7 @@ function ProductCard() {
       <div className="rounded-2xl bg-white p-3 shadow-card">
         <img src="/img/headphones.jpg" alt="Sand coloured over-ear headphones" className="aspect-[5/4] w-full rounded-xl object-cover" />
         <p className="mt-3 text-sm font-semibold leading-snug">NoiseFit Over-Ear Headphones</p>
-        <p className="mt-1 font-extrabold">INR 2499</p>
+        <p className="mt-1 font-extrabold">₹2,499</p>
         <p className="mt-2 text-xs text-muted">Colour: {colour}</p>
         <div className="mt-2 flex gap-2.5">
           {colours.map((c) => (
@@ -172,9 +172,9 @@ function ProductCard() {
 }
 
 const activity = [
-  { n: 1, name: "ananyaa.verma", text: "started following you" },
-  { n: 4, name: "rahul.k", text: "commented: “Where is this jacket from? 😍”" },
-  { n: 5, name: "sneha.p", text: "shared your post" },
+  { n: 6, name: "ananyaa.verma", text: "started following you" },
+  { n: 5, name: "rahul.k", text: "commented: “Where is this jacket from? 😍”" },
+  { n: 1, name: "sneha.p", text: "shared your post" },
 ];
 
 function ActivityCard() {
@@ -210,7 +210,7 @@ function CheckoutCard() {
         <div className="mt-2 grid gap-1 text-xs text-muted">
           <p className="flex justify-between">Size <b className="text-ink">UK 8</b></p>
           <p className="flex justify-between">Delivery <b className="text-green-700">Free</b></p>
-          <p className="flex justify-between border-t border-line pt-1.5 text-sm text-ink">Total <b>INR 2499</b></p>
+          <p className="flex justify-between border-t border-line pt-1.5 text-sm text-ink">Total <b>₹2,499</b></p>
         </div>
         <button
           onClick={() => setPlaced(true)}
