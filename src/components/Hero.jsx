@@ -370,7 +370,7 @@ export default function Hero() {
           {/* The app */}
           <div data-el="phone" className="hero-phone absolute rounded-[42px] border-[8px] border-[#17100f] bg-white p-3 text-ink shadow-[0_0_0_1.5px_#5b4a4c,0_50px_90px_-30px_rgba(60,0,15,.6)] will-change-transform">
             <p className="flex items-center gap-1.5 pb-2.5 text-sm font-extrabold">
-              <LogoMark className="h-5 w-5" /> B-Smart <Icon name="bell" className="ml-auto h-4 w-4" />
+              <LogoMark className="h-5 w-5" /> PicPin <Icon name="bell" className="ml-auto h-4 w-4" />
             </p>
             <p className="flex items-center gap-2 pb-2.5 text-xs font-bold">
               <Avatar n={2} className="h-7 w-7" /> rishi.patra <span className="text-brand">· Follow</span>
@@ -441,7 +441,7 @@ export default function Hero() {
               ))}
             </ul>
             <Button href={LOGIN_URL} className="mt-5 !hidden !px-7 !py-3.5 lg:mt-9 lg:!inline-flex">
-              Explore B-Smart <Icon name="arrow" className="h-4 w-4" />
+              Explore PicPin <Icon name="arrow" className="h-4 w-4" />
             </Button>
           </div>
 
@@ -472,11 +472,11 @@ export default function Hero() {
                   Your next favourite.
                 </h1>
                 <p className="mx-auto mt-6 max-w-[620px] text-balance px-3 text-[clamp(15px,1.35vw,21px)] font-medium leading-relaxed text-white/90 [text-shadow:0_2px_16px_rgba(11,4,6,.95)]">
-                  B-Smart is a social app and a marketplace in one. Share moments, watch short videos, chat with shops, and buy what you love.
+                  PicPin is a social app and a marketplace in one. Share moments, watch short videos, chat with shops, and buy what you love.
                 </p>
                 <div className="pointer-events-auto mt-7 flex flex-wrap justify-center gap-3">
                   <Button href={LOGIN_URL} className="!px-7 !py-3.5">
-                    Explore B-Smart <Icon name="arrow" className="h-4 w-4" />
+                    Explore PicPin <Icon name="arrow" className="h-4 w-4" />
                   </Button>
                   <Button href={LOGIN_URL} variant="white" className="!px-7 !py-3.5">
                     Start selling

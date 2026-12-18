@@ -61,7 +61,7 @@ export default function Navbar() {
             </Button>
           </span>
           <Button href={LOGIN_URL} className="!px-4 !py-2.5">
-            Join B-Smart
+            Join PicPin
           </Button>
           <button
             onClick={() => setOpen(!open)}

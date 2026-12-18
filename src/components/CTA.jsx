@@ -52,7 +52,7 @@ export default function CTA() {
         </h2>
         <div className="mt-10 flex flex-wrap justify-center gap-3">
           <Button href={LOGIN_URL} variant="white" className="!px-9 !py-4">
-            Join B-Smart <Icon name="arrow" className="h-4 w-4" />
+            Join PicPin <Icon name="arrow" className="h-4 w-4" />
           </Button>
           <a
             href={VENDOR_SIGNUP_URL}

@@ -63,10 +63,10 @@ export default function Footer() {
         </div>
 
         <p aria-hidden="true" className="outline-text mt-10 select-none whitespace-nowrap text-center text-[clamp(52px,15.5vw,190px)] font-extrabold leading-none tracking-[-0.04em]">
-          B-SMART
+          PICPIN
         </p>
 
-        <p className="mt-4 border-t border-line py-5 text-muted">© {new Date().getFullYear()} B-Smart. All rights reserved.</p>
+        <p className="mt-4 border-t border-line py-5 text-muted">© {new Date().getFullYear()} PicPin. All rights reserved.</p>
       </Container>
     </footer>
   );

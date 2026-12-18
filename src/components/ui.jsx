@@ -5,7 +5,7 @@ export function Logo({ light = false }) {
   return (
     <a href="#" className={`flex items-center gap-2 whitespace-nowrap text-xl font-extrabold tracking-tight ${light ? "text-white" : "text-ink"}`}>
       <LogoMark />
-      B-Smart
+      PicPin
     </a>
   );
 }
