@@ -7,7 +7,7 @@ function ProfilePreview() {
   return (
     <div className="grid w-full justify-items-center gap-2.5">
       <p className="flex items-center gap-1.5 justify-self-start text-xs font-extrabold">
-        <LogoMark className="h-5 w-5" /> B-Smart
+        <LogoMark className="h-5 w-5" /> PicPin
       </p>
       <img src="/img/people/avatar-9.webp" alt="" className="h-16 w-16 rounded-full object-cover" />
       <p className="text-sm font-bold">Create your profile</p>

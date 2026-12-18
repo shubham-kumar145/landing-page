@@ -1,4 +1,4 @@
-// "Good to know" facts. All of them come from the B-Smart blog and refund policy.
+// "Good to know" facts. All of them come from the PicPin blog and refund policy.
 import { Container, Heading, Icon } from "./ui";
 
 const STEPS = [

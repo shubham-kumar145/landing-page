@@ -12,7 +12,7 @@ function PhoneFrame({ children }) {
   return (
     <div className="mx-auto w-full max-w-[340px] rounded-[44px] border-[7px] border-ink bg-white p-3 shadow-card">
       <div className="flex items-center gap-2 px-1 pt-2 font-extrabold">
-        <LogoMark className="h-6 w-6" /> B-Smart
+        <LogoMark className="h-6 w-6" /> PicPin
         <span className="ml-auto flex gap-2.5">
           <Icon name="search" />
           <Icon name="chat" />

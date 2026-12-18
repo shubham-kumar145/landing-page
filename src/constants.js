@@ -128,13 +128,13 @@ export const STEPS = [
 ];
 
 export const FAQS = [
-  { q: "What is B-Smart?", a: "B-Smart is a social commerce platform where you can follow people and shops, discover products through posts, chat, and buy directly from the feed. You can also set up your own shop, share products and sell to a community that's interested." },
+  { q: "What is PicPin?", a: "PicPin is a social commerce platform where you can follow people and shops, discover products through posts, chat, and buy directly from the feed. You can also set up your own shop, share products and sell to a community that's interested." },
   { q: "How is it different from a regular online store?", a: "Shopping happens inside a social feed. You find products through posts from people and shops you follow, and you can talk to the vendor before you buy." },
-  { q: "Who can use B-Smart?", a: "Anyone. Join as a member to connect and shop, or as a vendor to sell your products and grow your business." },
-  { q: "How do I start selling on B-Smart?", a: "Sign in, set up your vendor shop and add your products. Then share posts about them to reach new buyers." },
+  { q: "Who can use PicPin?", a: "Anyone. Join as a member to connect and shop, or as a vendor to sell your products and grow your business." },
+  { q: "How do I start selling on PicPin?", a: "Sign in, set up your vendor shop and add your products. Then share posts about them to reach new buyers." },
   { q: "Do I need a separate account to sell?", a: "No. Switch your account to vendor in Settings and keep posting and following as before. It is one account, not a separate app." },
   { q: "Can I cancel an order?", a: "Yes, until the seller marks it as shipped. B-Coins go back to your wallet right away. Money paid through Razorpay usually takes 5 to 7 business days, depending on your bank." },
   { q: "Can I chat with vendors before buying?", a: "Yes. Send the vendor a direct message to ask about size, colour, stock or anything else." },
-  { q: "What are B-Coins and how do I earn them?", a: "B-Coins are the reward coins in your B-Smart wallet. You earn them by watching eligible videos, joining campaigns or events, and through special promotions. Use them towards marketplace orders or redeem them for gift cards. Some bonus coins may have an expiry date." },
-  { q: "Is it free to join?", a: "Yes, it's free to join B-Smart." },
+  { q: "What are B-Coins and how do I earn them?", a: "B-Coins are the reward coins in your PicPin wallet. You earn them by watching eligible videos, joining campaigns or events, and through special promotions. Use them towards marketplace orders or redeem them for gift cards. Some bonus coins may have an expiry date." },
+  { q: "Is it free to join?", a: "Yes, it's free to join PicPin." },
 ];

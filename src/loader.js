@@ -29,7 +29,7 @@ const markup = `
       <g clip-path="url(#ld-clip)"><g data-el="solid" fill="#fff"></g></g>
     </g>
   </svg>
-  <div data-el="word" class="loader-word"><b>B-Smart</b><span data-el="percent">0%</span></div>`;
+  <div data-el="word" class="loader-word"><b>PicPin</b><span data-el="percent">0%</span></div>`;
 
 // Real progress of the page: its images and fonts, from 0 to 1.
 function trackPage() {
@@ -56,7 +56,7 @@ export function runLoader() {
   const box = document.createElement("div");
   box.className = "loader";
   box.setAttribute("role", "status");
-  box.setAttribute("aria-label", "B-Smart is loading");
+  box.setAttribute("aria-label", "PicPin is loading");
   box.innerHTML = markup;
   document.body.append(box);
   site.inert = true;

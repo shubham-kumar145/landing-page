@@ -1,4 +1,4 @@
-// B-Smart logo pieces, traced from the original 1254 x 1254 artwork.
+// PicPin logo pieces, traced from the original 1254 x 1254 artwork.
 // from: direction each piece flies in from. centre: the point it turns around.
 export const PLAY =
   "M548 477Q548 461 564 461Q570 461 576 465L721 555Q730 561 730 571Q730 581 721 587L576 675Q570 680 562 680Q548 680 548 666Z";
